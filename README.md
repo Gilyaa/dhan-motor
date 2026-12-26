@@ -298,6 +298,6 @@ php artisan test
 ## Kontak & Lisensi
 
 - **Showroom:** Dhan Motor — Serang, Banten
-- **WhatsApp:** `082219307022`
+- **WhatsApp:** `085156118058`
 - **Repository:** [github.com/Gilyaa/dhan-motor](https://github.com/Gilyaa/dhan-motor)
 - **Lisensi:** Proyek ini bersifat open-source di bawah lisensi [MIT](https://opensource.org/licenses/MIT).
